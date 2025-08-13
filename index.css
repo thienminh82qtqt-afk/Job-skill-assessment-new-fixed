@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom styles */
+.card { @apply rounded-2xl border bg-white shadow-sm; }
+.card-header { @apply px-4 pt-4; }
+.card-title { @apply text-base md:text-lg font-semibold; }
+.card-content { @apply p-4; }
+.btn { @apply inline-flex items-center justify-center rounded-2xl px-4 py-2 border bg-white shadow-sm text-sm font-medium; }
+.btn-primary { @apply bg-black text-white; }
+.input { @apply w-full rounded-2xl border px-3 py-2 outline-none focus:ring-2 focus:ring-gray-300; }
+.select { @apply w-full rounded-2xl border px-3 py-2 bg-white; }
+.small { @apply text-sm text-gray-600; }
